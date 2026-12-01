@@ -2,6 +2,10 @@
 
 A new Flutter project.
 
+## Lab Activity 1A: Discussion
+
+I added an optional image to `NewsfeedCard` and display it with `Image.asset` when `hasImage` is true. To make each post’s image dynamic, I would pass an image path into the card and use that path instead of hardcoding the asset.
+
 ## Lab Activity 2: Discussion
 
 I used lists of maps to store the sample posts and notifications, then displayed them with `ListView.builder`. Each post has its own name, content, date, like count, and an image flag, so the card can show the sample asset or leave the image area empty. The feed contains 10 sample posts and the notification list generates 20 sample notifications.
