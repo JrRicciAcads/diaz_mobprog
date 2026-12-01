@@ -78,9 +78,7 @@ class NewsfeedCard extends StatelessWidget {
             ),
             SizedBox(height: ScreenUtil().setHeight(5)),
             hasImage == true
-                ? const Image(
-                    image: AssetImage('assets/images/hehehe.jpg'),
-                  )
+                ? const Image(image: AssetImage('assets/images/hehehe.jpg'))
                 : const SizedBox.shrink(),
             Row(
               mainAxisAlignment: MainAxisAlignment.spaceBetween,

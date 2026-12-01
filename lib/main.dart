@@ -1,7 +1,7 @@
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:flutter/material.dart';
+import 'package:diaz_mobprog/constants.dart';
 import 'package:diaz_mobprog/screens/home_screen.dart';
-import 'package:diaz_mobprog/screens/newsfeed_screen.dart';
 
 void main() {
   runApp(const MainApp());
@@ -19,12 +19,13 @@ class MainApp extends StatelessWidget {
       builder: (context, child) {
         return MaterialApp(
           debugShowCheckedModeBanner: false,
-          title: 'Facebook Replication',
+          title: 'FaceBOOK',
+          theme: ThemeData(
+            colorScheme: ColorScheme.fromSeed(seedColor: fbPrimary),
+            scaffoldBackgroundColor: const Color(0xFFF4F7FF),
+          ),
           initialRoute: '/home',
-          routes: {
-            '/newsfeed': (context) => const NewsfeedScreen(),
-            '/home': (context) => const HomeScreen(),
-          },
+          routes: {'/home': (context) => const HomeScreen()},
         );
       },
     );
