@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:diaz_mobprog/widgets/newsfeed_card.dart';
+import 'package:diaz_mobprog/widgets/post_card.dart';
 
 class NewsfeedScreen extends StatelessWidget {
   const NewsfeedScreen({super.key});
@@ -83,7 +83,7 @@ class NewsfeedScreen extends StatelessWidget {
       itemCount: posts.length,
       itemBuilder: (context, index) {
         final post = posts[index];
-        return NewsfeedCard(
+        return PostCard(
           userName: post['name'],
           postContent: post['content'],
           date: post['date'],

@@ -2,8 +2,8 @@ import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:diaz_mobprog/widgets/custom_text.dart';
 
-class NotificationWidget extends StatelessWidget {
-  const NotificationWidget({
+class CustomInfo extends StatelessWidget {
+  const CustomInfo({
     super.key,
     required this.name,
     required this.post,

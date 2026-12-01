@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
-import 'package:diaz_mobprog/widgets/notification.dart';
+import 'package:diaz_mobprog/widgets/custom_info.dart';
 
 class NotificationScreen extends StatefulWidget {
   const NotificationScreen({super.key});
@@ -31,7 +31,7 @@ class _NotificationScreenState extends State<NotificationScreen> {
 
           return Column(
             children: [
-              NotificationWidget(
+              CustomInfo(
                 name: notification['name']!,
                 post: notification['post']!,
                 description: notification['description']!,

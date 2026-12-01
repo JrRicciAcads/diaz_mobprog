@@ -4,7 +4,7 @@ import 'package:flutter_test/flutter_test.dart';
 import 'package:diaz_mobprog/screens/home_screen.dart';
 import 'package:diaz_mobprog/screens/newsfeed_screen.dart';
 import 'package:diaz_mobprog/screens/notification_screen.dart';
-import 'package:diaz_mobprog/widgets/newsfeed_card.dart';
+import 'package:diaz_mobprog/widgets/post_card.dart';
 
 Widget _testApp(Widget child) {
   return ScreenUtilInit(
@@ -19,7 +19,7 @@ void main() {
   ) async {
     await tester.pumpWidget(
       _testApp(
-        const NewsfeedCard(
+        const PostCard(
           userName: 'Sample User',
           postContent: 'Sample post',
           date: 'Today',
@@ -38,7 +38,7 @@ void main() {
   ) async {
     await tester.pumpWidget(
       _testApp(
-        const NewsfeedCard(
+        const PostCard(
           userName: 'Sample User',
           postContent: 'Sample post',
           date: 'Today',
@@ -112,7 +112,10 @@ void main() {
     );
     await tester.pumpAndSettle();
     expect(
-      find.descendant(of: find.byType(AppBar), matching: find.text('Profile')),
+      find.descendant(
+        of: find.byType(AppBar),
+        matching: find.text('VIN GASOLINE'),
+      ),
       findsOneWidget,
     );
   });

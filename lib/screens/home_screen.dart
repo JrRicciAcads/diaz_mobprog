@@ -14,7 +14,7 @@ class HomeScreen extends StatefulWidget {
 }
 
 class _HomeScreenState extends State<HomeScreen> {
-  static const _pageTitles = ['FaceBOOK', 'Notifications', 'Profile'];
+  static const _pageTitles = ['FaceBOOK', 'Notifications', 'VIN GASOLINE'];
 
   int _selectedIndex = 0;
   final PageController _pageController = PageController();

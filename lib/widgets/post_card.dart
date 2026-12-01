@@ -3,8 +3,8 @@ import 'package:flutter/material.dart';
 import 'package:diaz_mobprog/widgets/custom_text.dart';
 import 'package:diaz_mobprog/constants.dart';
 
-class NewsfeedCard extends StatelessWidget {
-  const NewsfeedCard({
+class PostCard extends StatelessWidget {
+  const PostCard({
     super.key,
     required this.userName,
     required this.postContent,
